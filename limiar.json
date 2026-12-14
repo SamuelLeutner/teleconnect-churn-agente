@@ -1,0 +1,6 @@
+{
+  "limiar": 0.4,
+  "custo_campanha": 1.0,
+  "custo_reposicao": 6.0,
+  "criterio": "menor custo em valida\u00e7\u00e3o cruzada no treino"
+}
